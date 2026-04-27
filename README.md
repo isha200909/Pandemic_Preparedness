@@ -46,8 +46,7 @@ The Tableau story is organized into the following views:
    - Compares average stringency index against deaths per million.
    - Examines whether stricter policy settings alone correlate with better outcomes.
 
-## Key Findings from the Story Points
-Based on the workbook story captions:
+## Key Findings from the Analysis:
 
 - Europe and South America showed high average deaths per million.
 - New deaths became less coupled with new cases after 2021 (consistent with vaccination-era effects).
@@ -72,7 +71,7 @@ The analysis suggests future preparedness should be multi-dimensional rather tha
 
 ## How to View
 1. Open the `.twbx` file in Tableau Desktop or Tableau Reader.
-2. Navigate to the story pages under **Story 1**.
+2. Navigate to the story pages under **StoryBoard**.
 3. Review each chart in sequence to follow the problem-to-insight narrative.
 
 ## Limitations
